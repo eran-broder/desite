@@ -45,7 +45,7 @@ body {
 
 .hero-content {
   text-align: center;
-  z-index: 1;
+  position: relative;
 }
 
 .hero-logo {
@@ -53,7 +53,7 @@ body {
   width: auto;
   margin-bottom: 2rem;
   opacity: 0.95;
-  filter: drop-shadow(0 10px 30px rgba(255, 255, 255, 0.1));
+  mix-blend-mode: screen;
 }
 
 .company-name {

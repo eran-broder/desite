@@ -15,7 +15,10 @@ function App() {
     <div className="App">
       <section className="hero">
         <div className="hero-content">
-          <img src="/DE_LOGO.png" alt="Digital Enzymes" className="hero-logo" />
+          <picture>
+            <source media="(prefers-reduced-motion: reduce)" srcSet="/DE_LOGO.png" />
+            <img src="/DE_LOGO.gif" alt="Digital Enzymes" className="hero-logo" width="640" height="640" />
+          </picture>
           <h1 className="company-name">Digital Enzymes</h1>
           <p className="tagline">AI Agents Consulting</p>
           <a href="#contact" className="cta-button">Get in Touch</a>
