@@ -4,8 +4,9 @@
   --soft: #9a9fae;
   --line: #26282f;
   --crimson: #dc143c;
+  --money: #ffb547;
+  --faint: #868b99;
   --display: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif;
-  --text: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
   --gutter: max(20px, env(safe-area-inset-left, 0px));
   color-scheme: dark;
 }
@@ -22,8 +23,8 @@ body {
   margin: 0;
   background: var(--black);
   color: var(--ink);
-  font-family: var(--text);
-  font-size: 17px;
+  font-family: var(--display);
+  font-size: 18px;
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
 }

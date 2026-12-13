@@ -11,8 +11,8 @@ export function Hero() {
         </h1>
         <p className="lead">Every Claude Code session, steered to spend fewer tokens.</p>
         <p className="more">
-          Lacodia watches your company's agentic sessions from the side and guides each one along its most
-          token-efficient path.
+          Not another settings file. Lacodia learns from your company's sessions, writes rules, and applies them on
+          every machine with no model in the loop.
         </p>
         <a className="primary" href="#contact">
           Talk to us

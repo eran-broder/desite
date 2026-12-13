@@ -1,4 +1,5 @@
 .hero-lacodia {
+  background: radial-gradient(ellipse 50% 60% at 22% 45%, rgba(220, 20, 60, 0.14), transparent 70%);
   display: grid;
   grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
   align-items: center;
@@ -101,23 +102,14 @@
   color: var(--crimson);
 }
 
-.pillars {
-  padding-block: clamp(56px, 10vh, 110px);
-}
-
 .pillars h2 {
-  margin: 0 0 40px;
-  font-family: var(--display);
-  font-weight: 600;
-  font-size: clamp(1.9rem, 3.6vw, 2.8rem);
-  letter-spacing: -0.02em;
-  text-wrap: balance;
+  margin-bottom: 44px;
 }
 
 .pillar-list {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 40px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 32px;
 }
 
 .pillar-list article {
@@ -135,6 +127,12 @@
 .pillar-list p {
   margin: 0;
   color: var(--soft);
+}
+
+@media (max-width: 1080px) {
+  .pillar-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 860px) {
