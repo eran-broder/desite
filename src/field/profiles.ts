@@ -1,0 +1,28 @@
+import type { Profile } from './types';
+
+export const PROFILES: Profile[] = [
+  { name: 'Maya', role: 'Staff engineer', monthly: 4200 },
+  { name: 'Tom', role: 'Intern, unsupervised', monthly: 6900 },
+  { name: 'Priya', role: 'Tech lead', monthly: 3100 },
+  { name: 'Jonas', role: 'Backend, refactoring since March', monthly: 5400 },
+  { name: 'Aiko', role: 'Frontend engineer', monthly: 1800 },
+  { name: 'Dana', role: 'Platform team of one', monthly: 7300 },
+  { name: 'Luca', role: 'Data engineer', monthly: 2600 },
+  { name: 'Noor', role: 'Security, reads every diff', monthly: 2900 },
+  { name: 'Sam', role: 'Says "one more prompt"', monthly: 8100 },
+  { name: 'Ines', role: 'Mobile engineer', monthly: 1500 },
+  { name: 'Oren', role: 'Architect, 14 open sessions', monthly: 9400 },
+  { name: 'Wei', role: 'Machine learning engineer', monthly: 3800 },
+  { name: 'Zoe', role: 'Product manager, vibe coding', monthly: 2200 },
+  { name: 'Mateo', role: 'DevOps, pastes whole logs', monthly: 6100 },
+  { name: 'Hana', role: 'QA engineer', monthly: 1200 },
+  { name: 'Ravi', role: 'Never closes a session', monthly: 7700 },
+  { name: 'Elin', role: 'Engineering manager', monthly: 900 },
+  { name: 'Kofi', role: 'Full stack engineer', monthly: 3400 },
+  { name: 'Yael', role: 'Rewrites it in Rust, monthly', monthly: 5800 },
+  { name: 'Ben', role: 'Founder, still commits', monthly: 4600 },
+  { name: 'Sofia', role: 'Site reliability, 3am sessions', monthly: 5100 },
+  { name: 'Arjun', role: 'New hire, reading the monorepo', monthly: 6400 },
+  { name: 'Mila', role: 'Designer who ships', monthly: 1300 },
+  { name: 'Theo', role: 'Asks the agent to ask the agent', monthly: 8800 },
+];

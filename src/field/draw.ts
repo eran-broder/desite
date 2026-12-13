@@ -1,6 +1,7 @@
 import { HUB, SIZE } from './layout';
 import { drawParticle } from './drawParticles';
 import { drawPerson } from './drawPeople';
+import { drawProfile } from './drawProfile';
 import type { Field } from './types';
 
 function drawHub(ctx: CanvasRenderingContext2D, mark: HTMLImageElement, clock: number) {
@@ -20,4 +21,5 @@ export function draw(ctx: CanvasRenderingContext2D, field: Field, mark: HTMLImag
   drawHub(ctx, mark, field.clock);
   field.particles.forEach((particle) => drawParticle(ctx, particle));
   field.people.forEach((person) => drawPerson(ctx, person, field.clock));
+  if (field.hovered) drawProfile(ctx, field.hovered);
 }

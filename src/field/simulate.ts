@@ -1,4 +1,5 @@
 import { GRID, SESSIONS_PER_PERSON, headOf, hubRimToward, sessionPlace } from './layout';
+import { PROFILES } from './profiles';
 import type { Field, Guide, Person, Session } from './types';
 
 const STEER_AFTER_SECONDS = 3;
@@ -11,17 +12,19 @@ const between = (low: number, high: number) => low + Math.random() * (high - low
 
 const newSession = (): Session => ({ on: Math.random() < 0.62, flipIn: between(3, 10), spendIn: between(0, 1.2) });
 
-function newPerson(col: number, row: number): Person {
+function newPerson(cell: number): Person {
+  const col = cell % GRID.cols;
+  const row = Math.floor(cell / GRID.cols);
   const sessions = Array.from({ length: SESSIONS_PER_PERSON }, newSession);
   const x = GRID.left + col * GRID.stepX + (row % 2) * 18;
   const y = GRID.top + row * GRID.stepY;
-  return { x, y, sessions, steered: false, called: false, hitAt: null };
+  return { x, y, profile: PROFILES[cell % PROFILES.length], sessions, steered: false, called: false, hitAt: null };
 }
 
 export function createField(): Field {
   const cells = Array.from({ length: GRID.cols * GRID.rows }, (_, index) => index);
-  const people = cells.map((cell) => newPerson(cell % GRID.cols, Math.floor(cell / GRID.cols)));
-  return { people, particles: [], clock: 0 };
+  const people = cells.map(newPerson);
+  return { people, particles: [], clock: 0, hovered: null };
 }
 
 function flip(session: Session, dt: number) {

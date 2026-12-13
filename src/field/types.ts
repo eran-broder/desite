@@ -9,7 +9,14 @@ export interface Session {
   spendIn: number;
 }
 
+export interface Profile {
+  name: string;
+  role: string;
+  monthly: number;
+}
+
 export interface Person extends Point {
+  profile: Profile;
   sessions: Session[];
   steered: boolean;
   called: boolean;
@@ -41,4 +48,5 @@ export interface Field {
   people: Person[];
   particles: Particle[];
   clock: number;
+  hovered: Person | null;
 }

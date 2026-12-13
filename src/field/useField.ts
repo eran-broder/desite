@@ -1,5 +1,6 @@
 import { useEffect, type RefObject } from 'react';
 import { draw } from './draw';
+import { watchPointer } from './hover';
 import { SIZE } from './layout';
 import { createField, step } from './simulate';
 import type { Field } from './types';
@@ -50,8 +51,17 @@ export function useField(canvasRef: RefObject<HTMLCanvasElement | null>) {
     const field = createField();
     const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const mark = loadMark(() => draw(ctx, field, mark));
-    if (!still) return animate(ctx, field, mark);
-    fastForward(field);
-    draw(ctx, field, mark);
+    const redraw = () => draw(ctx, field, mark);
+    const unwatch = watchPointer(canvas, field, still ? redraw : () => undefined);
+    if (still) {
+      fastForward(field);
+      redraw();
+      return unwatch;
+    }
+    const stop = animate(ctx, field, mark);
+    return () => {
+      stop();
+      unwatch();
+    };
   }, [canvasRef]);
 }

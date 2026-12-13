@@ -20,7 +20,7 @@ export function Hero() {
       </div>
       <figure className="scene">
         <FieldCanvas />
-        <figcaption>Every dot is a live session buying tokens. Lacodia reaches them one by one. An illustration, not a forecast.</figcaption>
+        <figcaption>Every dot is a live session buying tokens. Lacodia reaches them one by one. Point at anyone to meet them. Names and amounts are made up.</figcaption>
       </figure>
     </section>
   );
