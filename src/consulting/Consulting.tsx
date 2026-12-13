@@ -51,7 +51,7 @@ export function Consulting() {
         <Hero />
         <Clients />
         <ProductDoor />
-        <Contact />
+        <Contact invitation="Let's build it together." promise="Tell us what you want your agents to do." />
       </main>
     </div>
   );

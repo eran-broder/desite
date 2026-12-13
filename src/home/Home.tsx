@@ -23,7 +23,7 @@ export function Home() {
         <Rules />
         <Saved />
         <Pillars />
-        <Contact />
+        <Contact invitation="Give us two weeks." promise="We will show you your number." />
       </main>
     </div>
   );
