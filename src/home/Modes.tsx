@@ -8,8 +8,8 @@ export function Modes() {
       <div className="mode-pair">
         <article className="mode ai rise">
           <h3>AI mode</h3>
-          <p>Reads every session, at night.</p>
-          <p>Writes the rules.</p>
+          <p>Reads the sessions, at night.</p>
+          <p>Proposes the rules. You approve them.</p>
         </article>
         <div className="mode-link rise" aria-hidden="true">
           <span>rules</span>
@@ -21,7 +21,7 @@ export function Modes() {
           <p>No model. Same input, same output.</p>
         </article>
       </div>
-      <p className="verdict rise">AI writes the rules. Rules do the work.</p>
+      <p className="verdict rise">AI proposes the rules. You approve. Rules do the work.</p>
     </Reveal>
   );
 }

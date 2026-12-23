@@ -6,7 +6,7 @@ export function Branches() {
       <a className="branch product" href="#lacodia">
         <span className="kind">Our product</span>
         <strong>Lacodia</strong>
-        <span>Lower the cost of every Claude Code session across your company.</span>
+        <span>Lower the cost of every Claude Code and Codex session across your company.</span>
       </a>
       <a className="branch" href={CONSULTING_URL}>
         <span className="kind">Our consulting</span>

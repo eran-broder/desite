@@ -8,15 +8,23 @@ interface Pillar {
 const PILLARS: Pillar[] = [
   {
     title: 'Never in the path',
-    body: "Your sessions keep talking to Claude directly. Lacodia works from the side, through Claude Code's own hooks.",
+    body: "Your sessions keep talking to the model directly. Lacodia works from the side, through the agents' own hooks. If it stops, the agent works exactly as before.",
   },
   {
     title: 'Inside your environment',
-    body: 'It runs in your own cloud, on Anthropic seats or Amazon Bedrock. No prompt, no code and no metric leaves it.',
+    body: 'One container in your own cloud holds the rules and the measurements. Every machine talks only to it. Nothing is sent to us.',
   },
   {
-    title: 'Measured, not claimed',
-    body: 'A comparison group receives no changes. The saving is the difference, checked against your own bill.',
+    title: 'One command per machine',
+    body: 'An invitation and one install command enrol a machine and add the hooks. Removing it is one command too.',
+  },
+  {
+    title: 'Measured before it changes anything',
+    body: 'Every machine starts in record only: Lacodia measures what it would keep and changes nothing. You switch it on when your own numbers say so.',
+  },
+  {
+    title: 'Always a way back',
+    body: 'Every rule can be read, tuned or switched off. An engineer can pause Lacodia on their machine at any time.',
   },
   {
     title: 'No savings, no fee',

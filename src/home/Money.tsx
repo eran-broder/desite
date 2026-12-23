@@ -56,13 +56,13 @@ export function Money() {
           <SliceBar key={slice.label} slice={slice} />
         ))}
       </div>
-      <h3 className="rise">What AI mode found in our own month</h3>
+      <h3 className="rise">What AI mode found in one month</h3>
       <ul className="findings">
         {FINDINGS.map((finding) => (
           <FindingRow key={finding.cost} finding={finding} />
         ))}
       </ul>
-      <p className="note">Measured on 30 days of our own Claude Code sessions, at list prices. These are findings, not savings.</p>
+      <p className="note">Measured on 30 days of real Claude Code sessions, at list prices. These are findings, not savings.</p>
     </Reveal>
   );
 }

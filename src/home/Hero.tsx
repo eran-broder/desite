@@ -9,10 +9,10 @@ export function Hero() {
           <img src="/lacodia-mark.png" alt="" />
           Lacodia
         </h1>
-        <p className="lead">Every Claude Code session, steered to spend fewer tokens.</p>
+        <p className="lead">Claude Code and Codex, reading less on every session.</p>
         <p className="more">
-          Not another settings file. Lacodia learns from your company's sessions, writes rules, and applies them on
-          every machine with no model in the loop.
+          Most of what a coding agent reads is tool output, and much of it is noise. Lacodia trims it on every
+          engineer's machine before the model sees it, with rules instead of a model, and measures what that kept.
         </p>
         <a className="primary" href="#contact">
           Talk to us
